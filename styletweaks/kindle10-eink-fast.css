@@ -1,0 +1,20 @@
+/* Kindle 10th Gen (167 DPI) Fast E-Ink Rendering */
+* {
+    box-shadow: none !important;
+    text-shadow: none !important;
+    transition: none !important;
+    animation: none !important;
+}
+body {
+    text-align: justify;
+    hyphens: auto;
+    line-height: 1.38;
+}
+h1, h2, h3 {
+    font-weight: bold;
+    page-break-after: avoid;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}

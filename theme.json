@@ -1,0 +1,20 @@
+{
+  "name": "Kindle 10th Gen Mosaic + Book Store",
+  "author": "indicreader",
+  "version": "1.0.0",
+  "tested_on": "Kindle 10th Gen (600x800, 167 DPI)",
+  "description": "High-contrast, zero-animation cover mosaic theme tuned for Kindle 10th Gen speed & RAM, with Book Store and SimpleUI pre-configured.",
+  "preview_url": "https://raw.githubusercontent.com/indicreader/kindle10-mosaic-store.kotheme/main/preview.png",
+  "dependencies": [
+    {
+      "type": "plugin",
+      "name": "simpleui.koplugin",
+      "zip_url": "https://github.com/doctorhetfield-cmd/simpleui.koplugin/releases/latest/download/simpleui.koplugin.zip"
+    },
+    {
+      "type": "plugin",
+      "name": "bookstore.koplugin",
+      "zip_url": "https://github.com/indicreader/bookstore.koplugin/releases/latest/download/bookstore.koplugin.zip"
+    }
+  ]
+}
